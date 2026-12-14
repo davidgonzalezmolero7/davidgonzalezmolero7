@@ -4,6 +4,7 @@
 
 **Quantum Computing Student @ UAM · Physics Background · Quantum Simulation & Error Mitigation**
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Site-8B5CF6?style=flat-square&logo=googlechrome&logoColor=white)](https://davidgonzalezmolero7.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/david-gonz%C3%A1lez-molero-081a1a1a5/)
 [![GitHub](https://img.shields.io/badge/GitHub-davidgonzalezmolero7-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/davidgonzalezmolero7)
 
@@ -39,6 +40,7 @@ I use this GitHub profile to document my academic projects, hackathon work, and 
 
 ![Qiskit](https://img.shields.io/badge/Qiskit-6929C4?style=flat-square&logo=qiskit&logoColor=white)
 ![IBM Quantum](https://img.shields.io/badge/IBM%20Quantum-052FAD?style=flat-square)
+![Stim](https://img.shields.io/badge/Stim-0EA5E9?style=flat-square)
 ![PennyLane](https://img.shields.io/badge/PennyLane-19B37B?style=flat-square)
 ![Cirq](https://img.shields.io/badge/Cirq-4285F4?style=flat-square)
 
