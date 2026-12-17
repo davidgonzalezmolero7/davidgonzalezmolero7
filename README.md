@@ -5,7 +5,7 @@
 **Quantum Computing Student @ UAM · Physics Background · Quantum Simulation & Error Mitigation**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Site-8B5CF6?style=flat-square&logo=googlechrome&logoColor=white)](https://davidgonzalezmolero7.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/david-gonz%C3%A1lez-molero-081a1a1a5/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/david-gonz%C3%A1lez-molero)
 [![GitHub](https://img.shields.io/badge/GitHub-davidgonzalezmolero7-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/davidgonzalezmolero7)
 
 </div>
@@ -44,6 +44,7 @@ I use this GitHub profile to document my academic projects, hackathon work, and 
 ![Stim](https://img.shields.io/badge/Stim-0EA5E9?style=flat-square)
 ![PennyLane](https://img.shields.io/badge/PennyLane-19B37B?style=flat-square)
 ![Cirq](https://img.shields.io/badge/Cirq-4285F4?style=flat-square)
+![D-Wave](https://img.shields.io/badge/D--Wave-111827?style=flat-square)
 
 **Programming & Scientific Computing**
 
@@ -60,4 +61,4 @@ I use this GitHub profile to document my academic projects, hackathon work, and 
 
 ### Connect
 
-Feel free to reach out on [LinkedIn](https://www.linkedin.com/in/david-gonz%C3%A1lez-molero-081a1a1a5/) if you'd like to discuss quantum computing, research collaborations, or opportunities.
+Feel free to reach out on [LinkedIn](https://www.linkedin.com/in/david-gonz%C3%A1lez-molero) if you'd like to discuss quantum computing, research collaborations, or opportunities.
